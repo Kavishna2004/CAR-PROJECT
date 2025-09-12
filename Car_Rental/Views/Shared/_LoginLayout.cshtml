@@ -1,0 +1,74 @@
+﻿
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Car_Rental</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0B2545, #13678A);
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .auth-card {
+            max-width: 400px;
+            width: 100%;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            padding: 2rem;
+        }
+
+            .auth-card h3 {
+                color: #0B2545;
+                font-weight: 600;
+                margin-bottom: 1.5rem;
+                text-align: center;
+            }
+
+        .btn-login {
+            background-color: #13678A;
+            border: none;
+        }
+
+            .btn-login:hover {
+                background-color: #0B2545;
+            }
+
+        .form-control:focus {
+            border-color: #13678A;
+            box-shadow: 0 0 0 0.2rem rgba(19,103,138,0.25);
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #13678A;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <div class="auth-card">
+        @RenderBody()
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

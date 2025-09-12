@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\11.9.2025\\Car_Rental\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\guest\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\guest\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\car_rental.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\car_rental.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\car\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\car\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\models\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\models\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\staff\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\staff\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\discount\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\discount\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\car\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\car\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\car\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\car\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\migrations\\20250911060040_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\migrations\\20250911060040_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|z:\\11.9.2025\\car_rental\\car_rental\\views\\shared\\_adminlayout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8DF37DC7-4FD8-4D87-99E0-614726CCFD6A}|Car_Rental\\Car_Rental.csproj|solutionrelative:car_rental\\views\\shared\\_adminlayout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\User\\Login.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\User\\Login.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T05:19:21.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_UserLayout.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Shared\\_UserLayout.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Shared\\_UserLayout.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAKwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T03:29:58.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Car_Rental\\wwwroot\\css\\site.css",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Car_Rental\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAAALUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-11T09:52:01.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Guest\\Home.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Guest\\Home.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Guest\\Home.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Guest\\Home.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T23:51:08.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Controllers\\UserController.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Car_Rental\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T23:09:05.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAMoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T23:10:21.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car_Rental",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Car_Rental.csproj",
+              "RelativeDocumentMoniker": "Car_Rental\\Car_Rental.csproj",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Car_Rental.csproj",
+              "RelativeToolTip": "Car_Rental\\Car_Rental.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T09:51:57.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Controllers\\StaffController.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "Car_Rental\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAkwFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:25:19.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Controllers\\AdminController.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Car_Rental\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T05:52:19.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GuestController.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\GuestController.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Controllers\\GuestController.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\GuestController.cs",
+              "RelativeToolTip": "Car_Rental\\Controllers\\GuestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:34:20.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Car.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Models\\Entities\\Car.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Models\\Entities\\Car.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Models\\Entities\\Car.cs",
+              "RelativeToolTip": "Car_Rental\\Models\\Entities\\Car.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA7wDYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:00:05.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Car\\List.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Car\\List.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Car\\List.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Car\\List.cshtml",
+              "ViewState": "AgIAABEBAAAAAAAAAAAWwCIBAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T06:07:05.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T23:06:08.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Controllers\\BookingController.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "Car_Rental\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T07:47:41.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_LoginLayout.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Shared\\_LoginLayout.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Shared\\_LoginLayout.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAgwD4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T04:52:32.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Discount\\List.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Discount\\List.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Discount\\List.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Discount\\List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T06:14:54.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Staff\\List.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Staff\\List.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Staff\\List.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Staff\\List.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T06:15:52.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250911060040_Second.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Migrations\\20250911060040_Second.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Migrations\\20250911060040_Second.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Migrations\\20250911060040_Second.cs",
+              "RelativeToolTip": "Car_Rental\\Migrations\\20250911060040_Second.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:00:41.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Car\\Add.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Car\\Add.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Car\\Add.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Car\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T06:06:59.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Car\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Car\\Edit.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Car\\Edit.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\Car\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T06:07:02.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Program.cs",
+              "RelativeDocumentMoniker": "Car_Rental\\Program.cs",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Program.cs",
+              "RelativeToolTip": "Car_Rental\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T23:16:38.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_AdminLayout.cshtml.css",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "RelativeToolTip": "Car_Rental\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-11T04:59:14.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Car_Rental\\Views\\_ViewStart.cshtml",
+              "ToolTip": "Z:\\11.9.2025\\Car_Rental\\Car_Rental\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Car_Rental\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T23:03:25.616Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

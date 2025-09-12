@@ -1,0 +1,250 @@
+﻿/* === OCEANIC TEAL & GOLD THEME === */
+/* 
+    Palette:
+    --deep-ocean: #0B2545;
+    --bright-teal: #13678A;
+    --gold-accent: #FFD700;
+    --steel-blue: #5A738E;
+    --light-bg: #F4F7F9;
+*/
+
+/* --- Google Font for a modern, clean look --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+    background-color: var(--light-bg);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- Sidebar Styling --- */
+.sidebar {
+    width: 260px;
+    background-color: #0B2545; /* Deep Ocean */
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 3px 0 20px rgba(0, 0, 0, 0.1);
+}
+
+    .sidebar .logo-container {
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    .sidebar hr {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* --- Sidebar Navigation Links --- */
+    .sidebar .nav-link {
+        color: #FFFFFF;
+        opacity: 0.7;
+        font-weight: 500;
+        padding: 0.8rem 1.5rem;
+        margin: 0.3rem 1rem;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+    }
+
+        .sidebar .nav-link i {
+            margin-right: 15px;
+            font-size: 1.1rem;
+            width: 20px;
+            transition: color 0.3s ease;
+        }
+
+        /* Hover & Active States */
+        .sidebar .nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+            opacity: 1;
+        }
+
+            .sidebar .nav-link:hover i {
+                color: #FFD700; /* Gold icon on hover */
+            }
+
+        .sidebar .nav-link.active {
+            background-color: #13678A; /* Bright Teal */
+            color: #FFFFFF;
+            opacity: 1;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(19, 103, 138, 0.3);
+        }
+
+            .sidebar .nav-link.active i {
+                color: #FFFFFF;
+            }
+
+    /* --- Profile Dropdown --- */
+    .sidebar .profile-dropdown a {
+        color: #FFFFFF;
+        font-weight: 600;
+    }
+
+    .sidebar .dropdown-menu {
+        background-color: #0B2545;
+        border: 1px solid #13678A;
+    }
+
+    .sidebar .dropdown-item {
+        color: #FFFFFF;
+    }
+
+        .sidebar .dropdown-item:hover {
+            background-color: #13678A;
+            color: white;
+        }
+
+/* --- Main Content Area --- */
+.main-content-wrapper {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+}
+
+
+.main-content {
+    padding: 2.5rem;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #FFFFFF;
+    border-top: 1px solid #e9ecef;
+    color: #5A738E; /* Steel Blue */
+}
+
+    .footer a {
+        color: #13678A;
+        font-weight: 600;
+    }
+
+
+
+/*================================================Discount Card CSS======================================*/
+
+
+.discount-card {
+    perspective: 1000px;
+    height: 250px;
+}
+
+.discount-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s ease-in-out; /* smooth easing */
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+/* optional delay */
+.discount-card:hover .discount-card-inner,
+.discount-card:active .discount-card-inner {
+    transform: rotateY(180deg);
+    transition-delay: 0.2s; /* 0.2 sec wait before flip */
+}
+/* FRONT */
+.discount-card-front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#0B2545,#13678A);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BACK */
+.discount-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    background: #f8f9fa;
+    transform: rotateY(180deg);
+    text-align: left;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+/*====================================== guest car css ==================================================*/
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+    margin:0;
+}
+
+.page-header {
+    background-color: #b0b0b0;
+    color: white;
+    padding: 3rem 1rem;
+    text-align: left;
+    font-weight: 500;
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer; /* shows pointer cursor */
+}
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        background-color: #fff; /* make card white on hover */
+    }
+
+.btn-book {
+    background-color: #007bff;
+    color: white;
+}
+
+    .btn-book:hover {
+        background-color: #0056b3;
+    }
+
+.btn-details {
+    background-color: #17c964;
+    color: white;
+}
+
+    .btn-details:hover {
+        background-color: #0fa851;
+    }
+
+footer {
+    background-color: #000;
+    color: white;
+    padding: 3rem 1rem;
+    margin-top: 3rem;
+}
+
+    footer a {
+        color: #17c964;
+        text-decoration: none;
+    }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+.pagination .page-link {
+    color: #007bff;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #007bff;
+    border-color: #007bff;
+}

@@ -1,0 +1,429 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Car_Rental.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Car_Rental.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\01.png",
+      "PackagePath": "staticwebassets\\Media\\01.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\02.png",
+      "PackagePath": "staticwebassets\\Media\\02.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\03.png",
+      "PackagePath": "staticwebassets\\Media\\03.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\Admin.png",
+      "PackagePath": "staticwebassets\\Media\\Admin.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\Logo.png",
+      "PackagePath": "staticwebassets\\Media\\Logo.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\RENTGO.png",
+      "PackagePath": "staticwebassets\\Media\\RENTGO.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\Rent Go.png",
+      "PackagePath": "staticwebassets\\Media\\Rent Go.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\Media\\car01.jpg",
+      "PackagePath": "staticwebassets\\Media\\car01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\02655399-d153-475a-8451-685b5d561f58.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\02655399-d153-475a-8451-685b5d561f58.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\040bf16d-0a50-417a-9f31-25b2163dd2c8.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\040bf16d-0a50-417a-9f31-25b2163dd2c8.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\14765c05-8c3c-4c6a-8567-07b588fdc1d0.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\14765c05-8c3c-4c6a-8567-07b588fdc1d0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\1c2475a5-34b4-4fdb-8744-2e1d813187ee.webp",
+      "PackagePath": "staticwebassets\\images\\cars\\1c2475a5-34b4-4fdb-8744-2e1d813187ee.webp"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\1eabc190-1bb5-47e2-a8e4-b3d13d8e16b6.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\1eabc190-1bb5-47e2-a8e4-b3d13d8e16b6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\1ee3fee9-83a9-4d69-b36b-f4475aef0a17.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\1ee3fee9-83a9-4d69-b36b-f4475aef0a17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\26563711-99b7-474d-a5d1-d15c236bfe1c.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\26563711-99b7-474d-a5d1-d15c236bfe1c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\27f7dd24-1de1-4492-80f3-a9afc07b0d69.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\27f7dd24-1de1-4492-80f3-a9afc07b0d69.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\2f31392d-30ef-4da4-b6a1-74b03ed98b12.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\2f31392d-30ef-4da4-b6a1-74b03ed98b12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\41cec7c2-1d3a-4ade-8a55-3f4a6e5727c8.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\41cec7c2-1d3a-4ade-8a55-3f4a6e5727c8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\494ccf74-54a8-4485-9655-7746282800f5.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\494ccf74-54a8-4485-9655-7746282800f5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\51e00e16-9c9d-4fa6-97e5-33b911cfbcbd.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\51e00e16-9c9d-4fa6-97e5-33b911cfbcbd.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\60ae73e1-8ce8-410d-8e99-cfba3f16c6dd.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\60ae73e1-8ce8-410d-8e99-cfba3f16c6dd.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\684505e5-74df-4f70-9f3e-6943cf21f6ce.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\684505e5-74df-4f70-9f3e-6943cf21f6ce.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\69090227-4b4c-47e5-8ddd-13364067b396.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\69090227-4b4c-47e5-8ddd-13364067b396.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\7cbc410c-faa8-43b6-a0be-03db04007b5c.png",
+      "PackagePath": "staticwebassets\\images\\cars\\7cbc410c-faa8-43b6-a0be-03db04007b5c.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\7fdbc82f-da7e-4a13-af9b-211bdae60e81.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\7fdbc82f-da7e-4a13-af9b-211bdae60e81.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\82b1d004-e8e0-446b-83d7-a7938871f052.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\82b1d004-e8e0-446b-83d7-a7938871f052.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\84eb94b7-1fbc-46dd-937e-b0cbf98d4c08.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\84eb94b7-1fbc-46dd-937e-b0cbf98d4c08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\86621eb1-f16d-4c6f-8052-b99ef348f5dd.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\86621eb1-f16d-4c6f-8052-b99ef348f5dd.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\9220e30f-4c86-4c38-b264-4b54e2fef3a0.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\9220e30f-4c86-4c38-b264-4b54e2fef3a0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\96bea0b0-c834-4615-a455-23382e643285.png",
+      "PackagePath": "staticwebassets\\images\\cars\\96bea0b0-c834-4615-a455-23382e643285.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\a753421b-876e-4361-9477-a1b36d798645.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\a753421b-876e-4361-9477-a1b36d798645.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\a9bba3c1-1d48-494b-bd91-231aefd67073.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\a9bba3c1-1d48-494b-bd91-231aefd67073.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\ab486aa9-a8a8-44f4-bdba-faba720f1264.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\ab486aa9-a8a8-44f4-bdba-faba720f1264.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\ae96c3e0-8a1a-4142-a243-0c48e1457a28.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\ae96c3e0-8a1a-4142-a243-0c48e1457a28.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\b5bbeda3-87aa-41b5-908a-3f78dea43319.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\b5bbeda3-87aa-41b5-908a-3f78dea43319.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\c9ee403c-16d6-404e-972f-8bad282b541f.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\c9ee403c-16d6-404e-972f-8bad282b541f.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\d7d7245f-8634-4fe8-bda7-f5e303d9aab1.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\d7d7245f-8634-4fe8-bda7-f5e303d9aab1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\df026778-d207-4bb0-a7af-3166028280fb.png",
+      "PackagePath": "staticwebassets\\images\\cars\\df026778-d207-4bb0-a7af-3166028280fb.png"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\f8a68920-b0f4-46cd-be93-866bf8018755.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\f8a68920-b0f4-46cd-be93-866bf8018755.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\fddfef49-7b67-49c2-90db-384b05261cc5.jpg",
+      "PackagePath": "staticwebassets\\images\\cars\\fddfef49-7b67-49c2-90db-384b05261cc5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\images\\cars\\fffbd91e-3157-47e5-bc53-96e9202dd7bb.jpeg",
+      "PackagePath": "staticwebassets\\images\\cars\\fffbd91e-3157-47e5-bc53-96e9202dd7bb.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\UT010336\\Documents\\Car_Rental\\Car_Rental\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Car_Rental.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Car_Rental.props",
+      "PackagePath": "build\\Car_Rental.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Car_Rental.props",
+      "PackagePath": "buildMultiTargeting\\Car_Rental.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Car_Rental.props",
+      "PackagePath": "buildTransitive\\Car_Rental.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

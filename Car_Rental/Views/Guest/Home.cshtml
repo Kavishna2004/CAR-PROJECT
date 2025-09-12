@@ -1,0 +1,191 @@
+﻿@{
+    Layout = "_UserLayout";
+}
+
+
+
+@* ======================== cars section =========================== *@
+
+
+@model IEnumerable<Car_Rental.Models.Entities.Car>
+
+
+<section id="carsSection" class="container my-5">
+    <div class="position-relative text-center text-white">
+        <img src="https://wallpaperaccess.com/full/9525701.png" class="img-fluid w-100" alt="Car Background" style="height: 550px; object-fit: cover; object-position: center;">
+
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.4);"></div>
+
+        <div class="position-absolute top-50 start-50 translate-middle">
+            <h1 class="fw-bold" style="font-size:70px;">Choose Your Car</h1>
+            <h3>Find Your Perfect Journey Partner</h3>
+        </div>
+    </div>
+
+
+    <!-- Car Cards Grid -->
+    <div class="container my-5">
+        <div class="row g-4">
+            <!-- Repeat this card for each car -->
+            <div class="row g-4">
+                <div class="container my-5">
+                    @if (Model != null && Model.Any())
+                    {
+                    <div class="row g-4">
+                        @foreach (var car in Model)
+                        {
+                        <div class="col-12 col-md-6 col-lg-4 mb-4">
+                            <div class="card shadow-sm">
+                                <img src="@car.ImageUrl" class="card-img-top" alt="@car.Brand @car.Model" />
+                                <div class="card-body">
+                                    <h6 class="card-title">@car.Brand @car.Model</h6>
+                                    <p class="text-muted mb-1">@car.RegistrationNumber</p>
+                                    <p class="text-primary fw-bold mb-2">$@car.RentalPricePerDay <small class="text-muted">/day</small></p>
+                                    <div class="d-flex gap-2">
+                                        <button class="btn btn-book flex-grow-1">Book now</button>
+                                        <button type="button" class="btn btn-details flex-grow-1" data-car-id="@car.CarId" data-bs-toggle="modal" data-bs-target="#carDetailsModal">Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        }
+                    </div>
+                    <!-- Car Details Modal -->
+                    <div class="modal fade" id="carDetailsModal" tabindex="-1" aria-labelledby="carDetailsModalLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                            <div class="modal-content shadow-lg border-0">
+                                <div class="modal-header bg-dark text-white">
+                                    <h5 class="modal-title" id="carDetailsModalLabel">Car Details</h5>
+                                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body p-4" id="carDetailsContent">
+                                    <p class="text-center text-muted">Loading car details...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    }
+                    else
+                    {
+                        <p class="text-center text-muted">No cars available.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Car Details Modal -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      var carDetailsModal = document.getElementById('carDetailsModal');
+      var carDetailsContent = document.getElementById('carDetailsContent');
+
+      carDetailsModal.addEventListener('show.bs.modal', function (event) {
+        var button = event.relatedTarget;
+        var carId = button.getAttribute('data-car-id');
+
+        carDetailsContent.innerHTML = '<p class="text-center">Loading...</p>';
+
+        fetch(`/Car/GetCarDetails/${carId}`)
+          .then(response => {
+            if (!response.ok) throw new Error('Network response was not ok');
+            return response.json();
+          })
+          .then(car => {
+            let offerText = "No Offer";
+            if (car.offerPercentage && car.offerPercentage > 0) {
+              offerText = car.offerPercentage + '%';
+            } else if (car.offerAmount && car.offerAmount > 0) {
+              offerText = '$' + car.offerAmount;
+            }
+
+            carDetailsContent.innerHTML = `
+              <div class="row">
+                <div class="col-md-6">
+                  <img src="${car.imageUrl || '/images/default-car.png'}" alt="${car.brand} ${car.model}" class="img-fluid rounded">
+                </div>
+                <div class="col-md-6">
+                  <h4>${car.brand} ${car.model} (${car.year})</h4>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>Registration:</strong> ${car.registrationNumber}</li>
+                    <li class="list-group-item"><strong>Value:</strong> $${car.value}</li>
+                    <li class="list-group-item"><strong>Fuel Type:</strong> ${car.fuelType}</li>
+                    <li class="list-group-item"><strong>Transmission:</strong> ${car.transmission}</li>
+                    <li class="list-group-item"><strong>Status:</strong> ${car.status}</li>
+                    <li class="list-group-item"><strong>Price/Day:</strong> <span class="fw-bold text-success">$${car.rentalPricePerDay}</span></li>
+                    <li class="list-group-item"><strong>Offer:</strong> ${offerText}</li>
+                  </ul>
+                </div>
+              </div>
+            `;
+          })
+          .catch(error => {
+            carDetailsContent.innerHTML = `<p class="text-danger text-center">Failed to load details: ${error.message}</p>`;
+          });
+      });
+    });
+</script>
+
+
+@* Contact Section *@
+
+<!-- Contact Us Section -->
+<section id="contact" class="py-5" style="background: #fff;">
+    <div class="position-relative text-center text-white">
+        <img src="https://static.vecteezy.com/system/resources/previews/001/263/984/non_2x/contact-us-concept-free-photo.jpg" class="img-fluid w-100" alt="Car Background" style="height: 550px; object-fit: cover; object-position: center; width:1000px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.4);"></div>
+    </div>
+
+    <!-- Contact Info Cards -->
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+
+            <!-- Address -->
+            <div class="card col-12 col-md-6 col-lg-3">
+                <div class="text-center p-4 shadow-sm bg-light">
+                    <div class="mb-3 mx-auto" style="width: 60px; height: 60px; background: #F09E42; display: flex; align-items: center; justify-content: center;">
+                        <i class="bi bi-geo-alt-fill text-white fs-3"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2">Address</h5>
+                    <p class="mb-0 text-muted">Kankesanroad Jaffna, Sri Lanka</p>
+                </div>
+            </div>
+
+            <!-- Mail Us -->
+            <div class="card col-12 col-md-6 col-lg-3">
+                <div class="text-center p-4 shadow-sm bg-light">
+                    <div class="mb-3 mx-auto" style="width: 60px; height: 60px; background: #F09E42; display: flex; align-items: center; justify-content: center;">
+                        <i class="bi bi-envelope-fill text-white fs-3"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2">Mail Us</h5>
+                    <p class="mb-0 text-muted">rentgo19@gmail.com</p>
+                </div>
+            </div>
+
+            <!-- Telephone -->
+            <div class="card col-12 col-md-6 col-lg-3">
+                <div class="text-center p-4 shadow-sm bg-light">
+                    <div class="mb-3 mx-auto" style="width: 60px; height: 60px; background: #F09E42; display: flex; align-items: center; justify-content: center;">
+                        <i class="bi bi-telephone-fill text-white fs-3"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2">Telephone</h5>
+                    <p class="mb-0 text-muted">(+94) 100 200 300</p>
+                </div>
+            </div>
+
+            <!-- Website -->
+            <div class="card col-12 col-md-6 col-lg-3">
+                <div class="text-center p-4 shadow-sm bg-light">
+                    <div class="mb-3 mx-auto" style="width: 60px; height: 60px; background: #F09E42; flex; align-items: center; justify-content: center;">
+                        <i class="bi bi-globe2 text-white fs-3"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2">Website</h5>
+                    <p class="mb-0 text-muted">rentgo19@gmail.com</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
